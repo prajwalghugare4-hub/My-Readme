@@ -5,13 +5,13 @@ About Me
 
 
 🌱 Currently learning to build real-world projects: a Task Manager app and a professional web application
-💻 Strong foundation in C, C++, and Python
+💻 Strong foundation in C, C++, Java and Python
 
 
 📚 Goal: Master software design principles, architecture, and problem-solving to become a well-rounded SE
 
 Currently Building
-🛠️ Task Manager App
+🛠️ AyurSense AI
 🌐 Professional Web Application
 
 
