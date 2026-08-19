@@ -1,7 +1,7 @@
 Hi, I'm Prajwal Ghugare 👋
 
 About Me
-🎯 Aspiring Software Engineer — focused on designing and understanding software deeply, not just building it
+🎯 Learning Computer Science — focused on designing and understanding software deeply, not just building it
 
 
 🌱 Currently learning to build real-world projects: a Task Manager app and a professional web application
