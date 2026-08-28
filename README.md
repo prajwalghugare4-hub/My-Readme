@@ -7,6 +7,10 @@ About Me
 🌱 Currently learning to build real-world projects: a Task Manager app and a professional web application
 💻 Strong foundation in C, C++, Java and Python
 
+Stack: 
+Programming language:HTML,CSS,JS,C++,Java and C
+FrameWork: Tailwindcss,React,FastAPI and Spring Boot
+Tools: Git/Github,Linux,Shell Scripting ,AWS ,GCP ,Kubernetes,Docker and Teraform 
 
 📚 Goal: Master software design principles, architecture, and problem-solving to become a well-rounded SE
 
